@@ -1,0 +1,135 @@
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+
+        }
+        body{
+            height: 100vh;
+        }
+        .nav{
+            background-color: #1E90FF;
+            border-radius: 8px;
+            height: 1cm; 
+            align-content: center;    
+            
+        }
+        .header{
+            display: flex;
+            flex-flow: wrap row;
+            align-items: center; 
+            font-size:18px;
+            gap: 30px;
+            cursor:pointer;
+            justify-content: center;   
+            align-content: center;      
+        }
+        
+        
+        .container{
+            display:flex;
+            width: 100%;
+            height: 100%;
+            border-radius:10px;
+            overflow: hidden;
+           
+        }
+        .left{
+            display: flex;
+            flex: 1;
+            width: 50%;
+
+            
+        }
+        .left img{
+            height: 100%;
+            width: 100%;
+          
+        }
+        .right{
+            display: flex;
+            flex-flow: column;
+            width: 50%;
+            flex-wrap: column;
+            justify-content: center;
+            padding: 50px;
+            background-color: #F7F8FC;
+            
+        }
+        .right h1{
+            display: flex;
+            font-size: 50px;
+             font-family: Courier, monospace;
+            column-gap: 20px;
+            justify-content: center;
+        }
+        .right p{
+            display: flex;
+             font-family: Courier, monospace;
+            color: rgb(55, 75, 97);
+            font-weight: bold;
+            gap: 20px;
+            justify-content: center;
+
+        }
+        label{
+            font-size: 18px;
+            font-weight: bold;
+            font-family: Courier, monospace;
+            color: rgba(0, 0, 0, 0.704);
+            font-weight: lighter;
+
+        }
+        .form{
+            display:flex;
+            flex-flow: column;
+        }
+        input{
+            font-style:normal ;
+            width: 100%;
+            height:40px;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+            font-size: 14px;
+
+
+        }
+        .forget{
+            display: flex;
+            flex-flow: row;
+            height: 30px;
+            flex-wrap: wrap row;
+            justify-content: end;
+            align-content: start;
+
+        }
+        .forget a{
+            text-decoration: none;
+            
+        }
+        button{
+            display: flex;
+            flex-flow: column;
+            justify-content: center;
+            width: 100%;
+            height: 40px;
+            color:black;
+            border-radius: 10px;
+            font-size: medium;
+            cursor: pointer;
+            background-color: #1E90FF;
+            
+
+        }
+        button:hover{
+            background: linear-gradient(112deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 27%, rgba(0, 212, 255, 1) 100%);
+        }
+        .register{
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+
+        }
+        .register a{
+            text-decoration: none;
+        }
